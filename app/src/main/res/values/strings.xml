@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">BrainDump</string>
+    <string name="enter_your_email">Enter Your Email</string>
+    <string name="welcome_back">Welcome Back !</string>
+    <string name="login_in_to_continue">Login In To Continue</string>
+    <string name="log_in">Log In</string>
+    <string name="forgot_password">Forgot Password</string>
+    <string name="new_user_want_to_sign_in">New User! Want to Sign In ?</string>
+    <string name="enter_your_password">Enter Your Password</string>
+    <string name="enter_your_note_content">Enter your note content</string>
+    <string name="enter_your_title_here">Enter Your title here</string>
+    <string name="save_note">Save Note</string>
+    <string name="this_is_your_code_which_appear_here">This is Your code which appear here</string>
+</resources>

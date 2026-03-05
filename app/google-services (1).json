@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "914112789105",
+    "project_id": "notesbrain-f275f",
+    "storage_bucket": "notesbrain-f275f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914112789105:android:a513dadcbc298e934f39d0",
+        "android_client_info": {
+          "package_name": "com.example.braindump"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1MJ04nYZ709gyr_STYmdClusja5hKpZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
